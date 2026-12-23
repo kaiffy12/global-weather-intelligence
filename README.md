@@ -16,7 +16,7 @@ Given the last 30 days of weather (9 variables) for any of 104 cities across 6 c
 The GRU won: its simpler two-gate design suited this data best, beating the LSTM with 24% fewer parameters. All three models beat the baseline by 14–16 points.
 
 - Best city (GRU): **Amsterdam — 73.34%**
-- Hardest city (GRU): **Istanbul — 61.15%**
+- Hardest cities (GRU): **Istanbul and Miami — tied at 61.15%**
 - All three models correct together: 32,460 of 59,696 test days; all wrong: 14,421
 - GRU led most months; LSTM took January, February and November
 
