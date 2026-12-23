@@ -42,10 +42,10 @@ The interactive demo runs the trained GRU **live in the browser** — pick any o
 ## Repository contents
 
 - `global_weather_intelligence.ipynb` — full notebook: collection, validation, preparation, training, analysis
-- `city_data_backup.zip` — the 104-city dataset (417,872 rows)
+- `dataset_104_cities.zip` — the 104-city dataset (417,872 rows)
 - `rnn_best.keras`, `gru_best.keras`, `lstm_best.keras` — best-epoch model weights
 - `index.html` — the live demo (single file, weights embedded)
-- `results_summary.json`, `per_city_accuracy.csv`, `monthly_accuracy.csv`, `test_predictions.csv`
+- `results_summary.json`, `per_city_accuracy.csv`, `monthly_accuracy.csv`
 - `fig_accuracy.png`, `fig_val_loss.png`
 
 ## Author
